@@ -42,7 +42,7 @@ A company with a website and a sign-up form is free, without a card.
 
 ### Repositories
 
-- **[openpolsia](https://github.com/janwilmake/openpolsia)**: Firmkit itself, open source under AGPL-3.0
+- **[firmkit](https://github.com/firmkit-ai/firmkit)**: Firmkit itself, open source under AGPL-3.0
 - **[firmkit-agent](https://github.com/firmkit-ai/firmkit-agent)**: the plugin with Firmkit's skills for your AI app, MIT
 
 Questions? [support@firmkit.ai](mailto:support@firmkit.ai)
