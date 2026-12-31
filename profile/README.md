@@ -33,12 +33,10 @@ Step by step for Claude, ChatGPT, Grok Bot and others: **[pick your AI app](http
 
 ### What your AI gets
 
-| | |
-|---|---|
-| **Website & apps** | Hosted, on your own domain |
-| **Email** | Your company's address, replies and a newsletter |
-| **Payments** | Stripe, tested before you go live |
-| **Customers** | Sign-ups, bookings, analytics and social posts |
+- **Website & apps**: hosted, on your own domain
+- **Email**: your company's address, replies and a newsletter
+- **Payments**: Stripe, tested before you go live
+- **Customers**: sign-ups, bookings, analytics and social posts
 
 A company with a website and a sign-up form is free, without a card.
 
